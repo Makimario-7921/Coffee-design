@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bean & Bloom Coffee</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="bean" aria-hidden="true"></div>
+        <a href="#hero" aria-label="Bean & Bloom home">Bean & Bloom</a>
+      </div>
+      <nav class="links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#menu">Menu</a>
+        <a href="#pricing">Price</a>
+        <a href="#location">Location</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="container mobile" id="mobileNav" aria-label="Mobile navigation">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#menu">Menu</a>
+      <a href="#pricing">Price</a>
+      <a href="#location">Location</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div>
+        <span class="eyebrow">Artisan Coffee • Nairobi</span>
+        <h1>Freshly Roasted. Slow Brewed. Lovingly Served.</h1>
+        <p>Welcome to <strong>Bean & Bloom</strong> — your neighbourhood coffee spot for specialty espresso, flaky pastries, and cozy vibes. Sit in, sip slowly, or take your cup on the go.</p>
+        <div class="hero-cta">
+          <a href="#menu" class="btn btn-primary">View Menu</a>
+          <a href="#contact" class="btn btn-outline">Book Catering</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="Highlights">
+        <h3>Today’s Highlights</h3>
+        <ul>
+          <li>Single Origin: Ethiopia Yirgacheffe — floral & citrus</li>
+          <li>Fresh bakes from 6:30 AM — croissants & muffins</li>
+          <li>Buy 5 coffees, get the 6th free (loyalty card)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="about-card reveal">
+        <h2>About Us</h2>
+        <p class="lead">We’re a small, independent coffee house dedicated to ethical sourcing and beautiful brews.</p>
+        <p>Our beans are carefully selected from sustainable farms, roasted weekly in small batches, and prepared by baristas who love their craft. Whether you’re into bold espresso or silky filter coffee, we’ve got your cup.</p>
+        <p class="note">P.S. Ask about our <strong>Brew Club</strong>—weekly beans delivered to your door.</p>
+      </div>
+      <div class="about-photo reveal" aria-label="Coffee and pastries photo"></div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section alt" id="services">
+    <div class="container">
+      <h2>Services</h2>
+      <p class="lead">More than a café — we roast, cater, and create.</p>
+      <div class="grid cols-3">
+        <div class="card reveal"><div class="icon">☕</div><h3>Espresso Bar</h3><p>Classic and seasonal drinks crafted to perfection.</p></div>
+        <div class="card reveal"><div class="icon">🫘</div><h3>Roastery</h3><p>Freshly roasted beans, blends and single origins.</p></div>
+        <div class="card reveal"><div class="icon">🥐</div><h3>Bakery</h3><p>Daily bakes: croissants, muffins, cookies & more.</p></div>
+        <div class="card reveal"><div class="icon">🎉</div><h3>Catering & Events</h3><p>From office pop-ups to weddings — we bring the bar.</p></div>
+        <div class="card reveal"><div class="icon">📶</div><h3>Co-working</h3><p>Quiet corners, fast Wi-Fi, and plenty of plugs.</p></div>
+        <div class="card reveal"><div class="icon">📦</div><h3>Subscriptions</h3><p>Weekly or monthly coffee subscriptions delivered.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section class="section" id="menu">
+    <div class="container">
+      <h2>Menu</h2>
+      <p class="lead">Our bestsellers — available hot or iced.</p>
+      <div class="menu-grid">
+        <div class="menu-item reveal"><span><strong>Espresso</strong></span><span class="dots"></span><span class="price">KSh 200</span></div>
+        <div class="menu-item reveal"><span><strong>Americano</strong></span><span class="dots"></span><span class="price">KSh 250</span></div>
+        <div class="menu-item reveal"><span><strong>Cappuccino</strong></span><span class="dots"></span><span class="price">KSh 320</span></div>
+        <div class="menu-item reveal"><span><strong>Latte</strong></span><span class="dots"></span><span class="price">KSh 340</span></div>
+        <div class="menu-item reveal"><span><strong>Mocha</strong></span><span class="dots"></span><span class="price">KSh 380</span></div>
+        <div class="menu-item reveal"><span><strong>Flat White</strong></span><span class="dots"></span><span class="price">KSh 340</span></div>
+        <div class="menu-item reveal"><span><strong>Cold Brew</strong></span><span class="dots"></span><span class="price">KSh 360</span></div>
+        <div class="menu-item reveal"><span><strong>Chai Latte</strong></span><span class="dots"></span><span class="price">KSh 320</span></div>
+        <div class="menu-item reveal"><span><strong>Croissant</strong></span><span class="dots"></span><span class="price">KSh 260</span></div>
+        <div class="menu-item reveal"><span><strong>Muffin</strong></span><span class="dots"></span><span class="price">KSh 220</span></div>
+        <div class="menu-item reveal"><span><strong>Breakfast Sandwich</strong></span><span class="dots"></span><span class="price">KSh 450</span></div>
+        <div class="menu-item reveal"><span><strong>Toastie (Cheese & Ham)</strong></span><span class="dots"></span><span class="price">KSh 480</span></div>
+      </div>
+      <p class="note">Prices include VAT. Dairy-free options available (almond, oat, soy).</p>
+    </div>
+  </section>
+
+  <!-- Pricing (Packages) -->
+  <section class="section alt" id="pricing">
+    <div class="container">
+      <h2>Price — Packages & Deals</h2>
+      <p class="lead">Save with bundles or subscribe for fresh beans.</p>
+      <div class="pricing">
+        <div class="card reveal">
+          <span class="badge">Popular</span>
+          <h3>Breakfast Combo</h3>
+          <p>Any coffee + pastry</p>
+          <p class="price-xl">KSh 550</p>
+          <a href="#contact" class="btn btn-primary" aria-label="Order Breakfast Combo">Order</a>
+        </div>
+        <div class="card reveal">
+          <h3>Coffee Flight</h3>
+          <p>3 × 6oz pour-overs (single origin)</p>
+          <p class="price-xl">KSh 750</p>
+          <a href="#contact" class="btn btn-outline">Book a tasting</a>
+        </div>
+        <div class="card reveal">
+          <h3>Brew Club (Monthly)</h3>
+          <p>2 × 250g bags — delivered</p>
+          <p class="price-xl">KSh 2,200</p>
+          <a href="#contact" class="btn btn-outline">Subscribe</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location -->
+  <section class="section" id="location">
+    <div class="container location-grid">
+      <div class="card reveal">
+        <h2>Location</h2>
+        <p class="lead">Visit us in Westlands, Nairobi.</p>
+        <p><strong>Address:</strong> 12 Riverside Lane, Westlands, Nairobi</p>
+        <p><strong>Phone:</strong> <a href="tel:+254700000000">+254 700 000 000</a></p>
+        <p><strong>Email:</strong> <a href="mailto:hello@beanandbloom.co.ke">hello@beanandbloom.co.ke</a></p>
+        <ul class="hours">
+          <li><span>Mon–Fri</span><span>6:30 AM – 8:30 PM</span></li>
+          <li><span>Sat</span><span>7:00 AM – 8:30 PM</span></li>
+          <li><span>Sun</span><span>8:00 AM – 6:00 PM</span></li>
+        </ul>
+        <p><a class="btn btn-outline" href="https://maps.google.com/?q=Bean%20and%20Bloom%20Coffee%20Nairobi" target="_blank" rel="noopener">Get Directions</a></p>
+      </div>
+      <iframe class="map reveal" title="Map to Bean & Bloom Coffee" loading="lazy" allowfullscreen
+        src="https://www.google.com/maps?q=-1.2676,36.8110&hl=en&z=15&output=embed"></iframe>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section alt" id="contact">
+    <div class="container">
+      <h2>Contact</h2>
+      <p class="lead">Questions, orders, or event inquiries — we’d love to hear from you.</p>
+      <div class="grid cols-3">
+        <div class="card reveal" style="grid-column: span 2;">
+          <form id="contactForm">
+            <div>
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" required />
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required />
+            </div>
+            <div>
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" placeholder="+254…" />
+            </div>
+            <div>
+              <label for="subject">Subject</label>
+              <input id="subject" name="subject" type="text" placeholder="How can we help?" />
+            </div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Type your message…" required></textarea>
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Send Message</button>
+              <span class="note" id="formNote" aria-live="polite"></span>
+            </div>
+          </form>
+        </div>
+        <div class="card reveal">
+          <h3>Also find us on</h3>
+          <p><a href="#" aria-label="Instagram">Instagram</a> · <a href="#" aria-label="Facebook">Facebook</a> · <a href="#" aria-label="X">X</a></p>
+          <p class="note">For a working form on a static site, connect a service like Formspree or Netlify Forms, or email us directly at <a href="mailto:hello@beanandbloom.co.ke">hello@beanandbloom.co.ke</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">© <span id="year"></span> Bean & Bloom Coffee — Brewed with love in Nairobi.</div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
